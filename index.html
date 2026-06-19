@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hayden Shared Assets — Celebration GIFs</title>
+<style>
+  body{font-family:"Comic Sans MS","Trebuchet MS",system-ui,sans-serif;
+       background:linear-gradient(160deg,#f5edff,#ffeef8);color:#3b2a5a;
+       margin:0;padding:clamp(16px,4vw,40px);line-height:1.5;}
+  h1{color:#6d28d9;}
+  code{background:#fff;border-radius:6px;padding:2px 6px;}
+  pre{background:#fff;border-radius:12px;padding:14px;overflow:auto;
+      box-shadow:0 6px 18px rgba(109,40,217,.12);}
+  .row{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;}
+  button{appearance:none;border:none;cursor:pointer;border-radius:999px;
+         padding:14px 22px;font:inherit;font-weight:bold;color:#fff;
+         background:#8b5cf6;box-shadow:0 5px 0 rgba(0,0,0,.15);}
+  button:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.15);}
+  .muted{color:#8b7bb5;}
+</style>
+</head>
+<body>
+  <h1>🎉 Hayden Shared Assets</h1>
+  <p>Reusable GIF celebration library for Hayden's kid web games. Host once, call from anywhere.</p>
+
+  <h2>Use it in a game</h2>
+  <pre>&lt;script src="https://reindeerworks.github.io/hayden-shared-assets/celebrate.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  HaydenCelebrate.show({ categories: ["frozen", "other-disney"], message: "Great job!" });
+&lt;/script&gt;</pre>
+  <p class="muted">Categories: <code>demon-hunters</code>, <code>gabby</code>, <code>cute-animals</code>, <code>frozen</code>, <code>other-disney</code>.
+  Omit <code>categories</code> to pool all of them.</p>
+
+  <h2>Try it (live test)</h2>
+  <div class="row">
+    <button onclick="HaydenCelebrate.show({categories:['cute-animals'],message:'Aww! 🐾'})">Cute animals</button>
+    <button onclick="HaydenCelebrate.show({categories:['frozen'],message:'Let it go! ❄️'})">Frozen</button>
+    <button onclick="HaydenCelebrate.show({categories:['other-disney'],message:'Magic! ✨'})">Other Disney</button>
+    <button onclick="HaydenCelebrate.show({categories:['gabby'],message:'Meow! 🐱'})">Gabby</button>
+    <button onclick="HaydenCelebrate.show({categories:['demon-hunters'],message:'Hunt on! 🎤'})">Demon Hunters</button>
+    <button onclick="HaydenCelebrate.show({message:'Everything!'})">All categories</button>
+  </div>
+
+  <p class="muted">Manifest: <a href="gifs/manifest.json">gifs/manifest.json</a></p>
+
+  <script src="celebrate.js"></script>
+</body>
+</html>
